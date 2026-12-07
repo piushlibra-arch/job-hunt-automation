@@ -1,4 +1,4 @@
-# Job matches (updated 2026-12-06)
+# Job matches (updated 2026-12-07)
 
 - [score 7] [OneImaging: Cloud Systems Administrator](https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 6] [Sezzle: Senior Data Engineer, Credit Reporting](https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
@@ -6,9 +6,11 @@
 - [score 6] [Lemon.io: Senior Magento Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs)
 - [score 5] [V4C.ai: Databricks QA Engineer](https://weworkremotely.com/remote-jobs/v4c-ai-databricks-qa-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 5] [ProArch: Data Platform Architect](https://weworkremotely.com/remote-jobs/proarch-data-platform-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
+- [score 5] [Elvoro: AI Creative Engineer (Social Media)](https://weworkremotely.com/remote-jobs/elvoro-ai-creative-engineer-social-media?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs)
 - [score 4] [Movement Labs: Senior Data Engineers](https://weworkremotely.com/remote-jobs/movement-labs-senior-data-engineers?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 4] [Life360: Senior Software Engineer, Verticals (AI Native)](https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 4] [Careerflow.ai: Code Reviewer - Golang](https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
+- [score 4] [Careerflow.ai: Code Reviewer - C++/C# (LATAM)](https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 3] [Toptal: CAD scripting Expert](https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 3] [RHONDOS Inc: Director, Solutions Engineering](https://weworkremotely.com/remote-jobs/rhondos-inc-director-solutions-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 3] [Crazy Maple Studio: AI-Assisted Story Writer (1099 Contract)](https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
