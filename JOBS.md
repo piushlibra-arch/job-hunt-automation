@@ -1,6 +1,5 @@
-# Job matches (updated 2026-12-07)
+# Job matches (updated 2026-12-08)
 
-- [score 7] [OneImaging: Cloud Systems Administrator](https://weworkremotely.com/remote-jobs/oneimaging-cloud-systems-administrator?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 6] [Sezzle: Senior Data Engineer, Credit Reporting](https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 6] [Sezzle: Data Engineer II, Credit Reporting](https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 6] [Lemon.io: Senior Magento Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-magento-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs)
@@ -13,5 +12,6 @@
 - [score 4] [Careerflow.ai: Code Reviewer - C++/C# (LATAM)](https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 3] [Toptal: CAD scripting Expert](https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 3] [RHONDOS Inc: Director, Solutions Engineering](https://weworkremotely.com/remote-jobs/rhondos-inc-director-solutions-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
+- [score 3] [Lightbox Animation: Render Wrangler](https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 3] [Crazy Maple Studio: AI-Assisted Story Writer (1099 Contract)](https://weworkremotely.com/remote-jobs/crazy-maple-studio-ai-assisted-story-writer-1099-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 3] [Changing Lives Productions LLC: Assistant Editor](https://weworkremotely.com/remote-jobs/changing-lives-productions-llc-assistant-editor?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
