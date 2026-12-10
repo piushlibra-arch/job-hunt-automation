@@ -1,4 +1,4 @@
-# Job matches (updated 2026-12-09)
+# Job matches (updated 2026-12-10)
 
 - [score 6] [Sezzle: Senior Data Engineer, Credit Reporting](https://weworkremotely.com/remote-jobs/sezzle-senior-data-engineer-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 6] [Sezzle: Data Engineer II, Credit Reporting](https://weworkremotely.com/remote-jobs/sezzle-data-engineer-ii-credit-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
