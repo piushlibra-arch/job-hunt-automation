@@ -1,5 +1,6 @@
-# Job matches (updated 2026-12-13)
+# Job matches (updated 2026-12-14)
 
+- [score 7] [Lemon.io: Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 6] [Volga Partners: AI/ML Engineer - Production AI & LLM Systems (India)](https://weworkremotely.com/remote-jobs/volga-partners-ai-ml-engineer-production-ai-llm-systems-india?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 6] [Airbnb: Engineering Manager, External Search & AI Optimization](https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 5] [Siemens: Senior Power Systems Consultant](https://weworkremotely.com/remote-jobs/siemens-senior-power-systems-consultant?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
@@ -9,9 +10,9 @@
 - [score 5] [Airbnb: Engineering Manager, Marketing Technology](https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-marketing-technology?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 4] [Pipe17: Growth Marketing Engineer](https://weworkremotely.com/remote-jobs/pipe17-growth-marketing-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 4] [Movement Labs: Senior Data Engineers](https://weworkremotely.com/remote-jobs/movement-labs-senior-data-engineers?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
-- [score 4] [Life360: Senior Software Engineer, Verticals (AI Native)](https://weworkremotely.com/remote-jobs/life360-senior-software-engineer-verticals-ai-native?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 4] [Intelligent Technical Solutions: Network Administrator (Remote)](https://weworkremotely.com/remote-jobs/intelligent-technical-solutions-network-administrator-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 4] [Careerflow.ai: Code Reviewer - Golang](https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 4] [Careerflow.ai: Code Reviewer - C++/C# (LATAM)](https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-c-c-latam?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
+- [score 3] [Mozilla: Staff Software Engineer, OS Integration](https://weworkremotely.com/remote-jobs/mozilla-staff-software-engineer-os-integration?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 3] [Lightbox Animation: Render Wrangler](https://weworkremotely.com/remote-jobs/lightbox-animation-render-wrangler?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 3] [CircleCI: Senior Software Engineer, Query](https://weworkremotely.com/remote-jobs/circleci-senior-software-engineer-query?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
