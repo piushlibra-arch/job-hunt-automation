@@ -1,4 +1,4 @@
-# Job matches (updated 2026-12-15)
+# Job matches (updated 2026-12-16)
 
 - [score 7] [Lemon.io: Senior React Full-stack Developer](https://weworkremotely.com/remote-jobs/lemon-io-senior-react-full-stack-developer-8?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
 - [score 6] [Airbnb: Engineering Manager, External Search & AI Optimization](https://weworkremotely.com/remote-jobs/airbnb-engineering-manager-external-search-ai-optimization?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs)
